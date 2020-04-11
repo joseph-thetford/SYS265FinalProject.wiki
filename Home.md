@@ -32,18 +32,24 @@ Configure DC 1 and 2
     * Set gateway to 172.16.1.2
     * Set DNS to 172.16.1.12
     * Set hostnames to dc01/02-group2
-    * Configure MGMT 1
-    * Change interface to LAN
-    * Set IP address to 172.16.1.14
-    * Set netmask to 255.255.255.0
-    * Set gateway to 172.16.1.2
-    * set DNS to 172.16.1.12
-
-Configure MGMT 2
+Configure MGMT 1 and 2
 * Change interface to LAN
-
+* Set IP address to 172.16.1.14 and 172.16.1.14 (for mgmt 1 and 2 respectively)
+* Set netmask to 255.255.255.0
+* Set gateway to 172.16.1.2
+* set DNS to 172.16.1.12
 
 ### Domain Creation
+On DC01 Enter the following Powershell commands:
+* Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
+* Install-ADDSForest -DomainName group22.local
+
+Reboot DC01
+
+
+On MGMT01:
+
+
 ### Joining WS1 and WS2 to the Domain
 ### Creating Redundant ADDS
 
