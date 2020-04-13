@@ -1,7 +1,7 @@
 # SYS265 Final Project
 Contributors: Ben Fretz, Giang Pham, Joe Thetford
 
-[[System RVTMs]]
+[System RVTMs](https://docs.google.com/document/d/1q4PixUPixnsDlvqeXqhSZV06mVo4DdcBp1MbVXXqW7U/edit?usp=sharing)
 
 ## Milestone 1
 ### Network Connection
