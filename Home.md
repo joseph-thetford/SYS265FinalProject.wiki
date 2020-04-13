@@ -59,6 +59,14 @@ Configure MGMT 1 and 2
 ![MS1_MGMT1_05](https://user-images.githubusercontent.com/54678845/79147449-f1e0e880-7d91-11ea-84db-ffbce5955e36.png)
 
 Configure W 1 and 2
+* Change interface to LAN
+* Set IP address to 172.16.1.110 and 172.16.1.111 (for w 1 and 2 respectively)
+* Set netmask to 255.255.255.0
+* Set gateway to 172.16.1.2
+* Set DNS to 172.16.1.12
+* Set alternate DNS to 172.16.1.13
+
+![MS1_W1_03](https://user-images.githubusercontent.com/54678845/79148476-83048f00-7d93-11ea-9333-595c0328b051.png)
 
 ### Domain Creation
 On DC01 Enter the following Powershell commands:
@@ -80,12 +88,27 @@ On MGMT01:
 
 ![MS1_MGMT1_01](https://user-images.githubusercontent.com/54678845/79082066-facdad80-7cf0-11ea-8ccb-f183896fd8a8.png)
 
-## Domain User Creation
+### Domain User Creation
 
 
 
-### Joining WS1 and WS2 to the Domain
+### Joining W1 and W2 to the Domain
+In Windows Powershell, enter the following commands:
+
+![MS1_W1_01](https://user-images.githubusercontent.com/54678845/79082085-22bd1100-7cf1-11ea-9acb-1da09f6c88f3.png)
+
+![MS1_W1_02](https://user-images.githubusercontent.com/54678845/79082096-37010e00-7cf1-11ea-8759-101b4675a096.png)
+
 ### Creating Redundant ADDS
+* Use the Powershell commands that were used to connect W 1 and 2 to the domain to connect DC2 to the domain.
+* Using MGMT1, add DC2 as a server for remote management in server manager
+* Install ADDS on DC2 and allow it to restart as necessary
+* Click the yellow flag in the top right corner of the GUI and promote DC2 to a domain controller
+
+![MS1_MGMT1_03](https://user-images.githubusercontent.com/54678845/79082116-5b5cea80-7cf1-11ea-9f7f-f2e637de838f.png)
+
+![MS1_MGMT1_04](https://user-images.githubusercontent.com/54678845/79082124-66177f80-7cf1-11ea-8b89-3fc18c7320b8.png)
+
 
 ## Milestone 2
 
