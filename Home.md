@@ -4,6 +4,7 @@ Contributors: Ben Fretz, Giang Pham, Joe Thetford
 [System RVTMs](https://docs.google.com/document/d/1q4PixUPixnsDlvqeXqhSZV06mVo4DdcBp1MbVXXqW7U/edit?usp=sharing)
 
 ## Milestone 1
+[Demo of Redundant ADDS](https://drive.google.com/file/d/1D1bGyBkxFFyTIVBS-22-epWJ-lqaktvz/view?usp=sharing)
 ### Network Connection
 Configure Firewall:
 * Set interface 1 to WAN
