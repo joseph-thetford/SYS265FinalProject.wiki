@@ -6,7 +6,8 @@ Contributors: Ben Fretz, Giang Pham, Joe Thetford
 ## Milestone 1
 [Demo of Redundant ADDS](https://drive.google.com/file/d/1D1bGyBkxFFyTIVBS-22-epWJ-lqaktvz/view?usp=sharing)
 ### Network Connection
-Configure Firewall:
+
+[[Configure Firewall]]
 * Set interface 1 to WAN
 * Set interface 2 to the group LAN
 * Set LAN IP address to 172.16.1.2
@@ -16,7 +17,7 @@ Configure Firewall:
 
 ![FW_MS1_01](https://user-images.githubusercontent.com/54678845/79082010-94e12600-7cf0-11ea-9a97-71a42e4a5e03.png)
 
-Configure DHCP 1 and 2:
+[[Configure DHCP 1 and 2]]
 * Change Interface to LAN
 * Via nmtui:
     * Set interface address to 172.16.1.10/24 and 172.16.1.11/24 (for dhcp 1 and 2 respectively)
@@ -27,7 +28,7 @@ Configure DHCP 1 and 2:
 
 ![MS1_DHCP2_01](https://user-images.githubusercontent.com/54678845/79144451-fa82f000-7d8c-11ea-8ffe-4a035b0fa52e.png)
 
-Configure DFS 1 and 2
+[[Configure DFS 1 and 2]]
 * Change interface to LAN
 * Via sconfig:
     * Set IP address to 172.16.1.12 and 172.16.1.13 (for dc 1 and 2 respectively)
@@ -39,7 +40,7 @@ Configure DFS 1 and 2
 
 ![MS1_DFS1_01](https://user-images.githubusercontent.com/54678845/79145280-5f8b1580-7d8e-11ea-830e-20e85e865b9c.png)
 
-Configure DC 1 and 2
+[[Configure DC 1 and 2]]
 * Change interface to LAN
 * Via sconfig:
     * Set IP address to 172.16.1.40 and 172.16.1.41 (for dfs 1 and 2 respectively)
@@ -51,7 +52,7 @@ Configure DC 1 and 2
 
 ![MS1_DC1_03](https://user-images.githubusercontent.com/54678845/79147120-72531980-7d91-11ea-90ba-8e1433387d95.png)
 
-Configure MGMT 1 and 2
+[[Configure MGMT 1 and 2]]
 * Change interface to LAN
 * Set IP address to 172.16.1.14 and 172.16.1.15 (for mgmt 1 and 2 respectively)
 * Set netmask to 255.255.255.0
@@ -61,7 +62,7 @@ Configure MGMT 1 and 2
 
 ![MS1_MGMT1_05](https://user-images.githubusercontent.com/54678845/79147449-f1e0e880-7d91-11ea-84db-ffbce5955e36.png)
 
-Configure W 1 and 2
+[[Configure W 1 and 2]]
 * Change interface to LAN
 * Set IP address to 172.16.1.110 and 172.16.1.111 (for w 1 and 2 respectively)
 * Set netmask to 255.255.255.0
