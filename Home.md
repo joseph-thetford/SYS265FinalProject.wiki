@@ -39,10 +39,6 @@ On MGMT01:
 
 ![MS1_MGMT1_01](https://user-images.githubusercontent.com/54678845/79082066-facdad80-7cf0-11ea-8ccb-f183896fd8a8.png)
 
-### Domain User Creation
-
-
-
 ### Joining W1 and W2 to the Domain
 In Windows Powershell, enter the following commands:
 
