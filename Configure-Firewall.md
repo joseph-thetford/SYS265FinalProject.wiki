@@ -1,4 +1,3 @@
-# Configure Firewall FW1
 * Set interface 1 to WAN
 * Set interface 2 to the group LAN
 * Set LAN IP address to 172.16.1.2
