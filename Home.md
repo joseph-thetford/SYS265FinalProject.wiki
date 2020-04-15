@@ -69,4 +69,7 @@ On DHCP 1:
 * `systemctl enable dhcpd`
 * `firewall-cmd --add-service=dhcp --permanent`
 * `firewall-cmd --reload`
+
+Repeat this process with DHCP 2 but instead of 172.16.1.101-150, assign it a range of 172.16.1.151-200
+
 ## Milestone 3
