@@ -1,4 +1,3 @@
-# Configure DFS 1 and 2
 * Change interface to LAN
 * Via sconfig:
     * Set IP address to 172.16.1.12 and 172.16.1.13 (for dc 1 and 2 respectively)
