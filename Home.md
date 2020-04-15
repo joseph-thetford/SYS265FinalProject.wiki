@@ -58,5 +58,15 @@ In Windows Powershell, enter the following commands:
 
 
 ## Milestone 2
+### Configuring DHCP 1 and 2 for DHCP Service
+On DHCP 1:
+* `sudo yum install dhcp -y`
+* Edit /etc/dhcp/dhcpd.conf to reflect the following
 
+![DHCP_conf_01](https://user-images.githubusercontent.com/54678845/79390922-93a53880-7f3e-11ea-9cf6-505a9a3d8aa0.png)
+
+* `systemctl start dhcpd`
+* `systemctl enable dhcpd`
+* `firewall-cmd --add-service=dhcp --permanent`
+* `firewall-cmd --reload`
 ## Milestone 3
