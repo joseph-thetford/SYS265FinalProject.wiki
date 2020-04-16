@@ -5,4 +5,4 @@
 * Set DNS to 172.16.1.12
 * Set alternate DNS to 172.16.1.13
 
-![MS1_W1_03](https://user-images.githubusercontent.com/54678845/79148476-83048f00-7d93-11ea-9333-595c0328b051.png)
+![MS1_W1_03](https://user-images.githubusercontent.com/54678845/79497025-05d85480-7ff5-11ea-9949-c4c03149c5f6.png)
