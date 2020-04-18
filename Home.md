@@ -21,6 +21,8 @@ Contributors: Ben Fretz, Giang Pham, Joe Thetford
 
 [[Configure W 1 and 2]]
 
+[[Configure Util]]
+
 ### Domain Creation
 On DC01 Enter the following Powershell commands:
 * Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
