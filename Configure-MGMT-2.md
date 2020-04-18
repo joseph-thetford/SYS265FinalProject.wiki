@@ -9,4 +9,6 @@
         * sudo apt install resolvconf
         * sudo systemctl start resolvconf
         * sudo systemctl enable resolvconf
-    * Edit /etc/resolv.conf to reflect the following:
+    * Add the following to /etc/resolv.conf:
+
+![MS1_MGMT2_01](https://user-images.githubusercontent.com/54678845/79649981-f71da900-817e-11ea-984d-73ff31c1b61b.png)
