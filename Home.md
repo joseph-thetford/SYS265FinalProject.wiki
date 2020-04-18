@@ -15,7 +15,9 @@ Contributors: Ben Fretz, Giang Pham, Joe Thetford
 
 [[Configure DC 1 and 2]]
 
-[[Configure MGMT 1 and 2]]
+[[Configure MGMT 1]]
+
+[[Configure MGMT 2]]
 
 [[Configure W 1 and 2]]
 
