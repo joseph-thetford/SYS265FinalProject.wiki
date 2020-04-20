@@ -97,5 +97,6 @@ On MGMT2:
 * sudo apt-get install python-pip python-setuptools -y
 * sudo pip install wheel pywinrm pywinrm[kerberos]
 
+### Join Util to the Domain
 
 ## Milestone 3
