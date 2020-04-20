@@ -23,6 +23,8 @@ Contributors: Ben Fretz, Giang Pham, Joe Thetford
 
 [[Configure Util]]
 
+[[Configure Docker]]
+
 ### Domain Creation
 On DC01 Enter the following Powershell commands:
 * Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
@@ -85,5 +87,15 @@ On W 1 and 2:
 * And enter the following to retrieve DNS settings via DHCP:
 
 ![MS2_DHCPconf_03](https://user-images.githubusercontent.com/54678845/79498657-ae87b380-7ff7-11ea-8438-f0fc28e17e32.png)
+
+### Configure Ansible Controller and Nodes
+
+On MGMT2:
+
+* sudo apt-get update
+* sudo apt-get install sshpass ansible -y
+* sudo apt-get install python-pip python-setuptools -y
+* sudo pip install wheel pywinrm pywinrm[kerberos]
+
 
 ## Milestone 3
