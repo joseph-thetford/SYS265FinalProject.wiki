@@ -98,7 +98,9 @@ On MGMT2:
 * sudo apt-get install python-pip python-setuptools -y
 * sudo pip install wheel pywinrm pywinrm[kerberos]
 
-[[Configuring Nodes]]
+[[Configuring Ansible Nodes]]
+
+[[Configuring Ansible Controller]]
 
 ### Join Util to the Domain
 
