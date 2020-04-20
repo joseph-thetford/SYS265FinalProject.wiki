@@ -1,3 +1,11 @@
+## Install Ansible on the Controller
+On MGMT2:
+* _sudo apt add-repository ppa:ansible/ansible_
+* _sudo apt-get update_
+* _sudo apt-get install sshpass ansible -y_
+* _sudo apt-get install python-pip python-setuptools -y_
+* _sudo pip install wheel pywinrm pywinrm[kerberos]_
+
 ## Encryption
 Create RSA keypair with a private key protected by a password as the deployer user on MGMT2.
 
