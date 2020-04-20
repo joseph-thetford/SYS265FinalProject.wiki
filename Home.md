@@ -92,6 +92,7 @@ On W 1 and 2:
 
 On MGMT2:
 
+* sudo apt add-repository ppa:ansible/ansible
 * sudo apt-get update
 * sudo apt-get install sshpass ansible -y
 * sudo apt-get install python-pip python-setuptools -y
