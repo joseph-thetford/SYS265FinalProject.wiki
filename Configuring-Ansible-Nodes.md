@@ -3,14 +3,14 @@
 * sudo usermod -aG wheel deployer
 * create /etc/sudoers/sys265 with the following contents:
 
-`deployer ALL=(ALL) NOPASSWORD: ALL`
+`deployer ALL=(ALL) NOPASSWD: ALL`
 
 ## Ubuntu (Docker)
 * _sudo adduser deployer_
 * _sudo usermod -aG sudoers_
 * create /etc/sudoers.d/sys265 with the following contents:
 
-`deployer ALL=(ALL) NOPASSWORD: ALL`
+`deployer ALL=(ALL) NOPASSWD: ALL`
 
 ## Windows Server (MGMT1, DC 1 and 2)
 Pull Ansible Agent from GitHub
