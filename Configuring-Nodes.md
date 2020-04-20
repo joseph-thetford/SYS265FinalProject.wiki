@@ -1,14 +1,14 @@
 ## CentOS (DHCP 1 and 2, Util)
 * sudo useradd deployer
 * sudo usermod -aG wheel deployer
-* vi /etc/sudoers/sys265
+* create /etc/sudoers/sys265 with the following contents:
 
 `deployer ALL=(ALL) NOPASSWORD: ALL`
 
 ## Ubuntu (Docker)
-* sudo adduser deployer
-* sudo usermod -aG sudoers
-* vi /etc/sudoers.d/sys265
+* _sudo adduser deployer_
+* _sudo usermod -aG sudoers_
+* create /etc/sudoers.d/sys265 with the following contents:
 
 `deployer ALL=(ALL) NOPASSWORD: ALL`
 
@@ -20,7 +20,7 @@ Pull Ansible Agent from GitHub
 Execute Ansible Configuration Script
 
 * Run Powershell as Administrator
-* __Unblock-File.\ansible.ps1__
-* __.\ansible.ps1 -Verbose__
+* _Unblock-File.\ansible.ps1_
+* _.\ansible.ps1 -Verbose_
 
 ## PFSense (FW1)
