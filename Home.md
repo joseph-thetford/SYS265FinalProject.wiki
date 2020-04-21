@@ -90,14 +90,6 @@ On W 1 and 2:
 
 ### Configure Ansible Controller and Nodes
 
-On MGMT2:
-
-* sudo apt add-repository ppa:ansible/ansible
-* sudo apt-get update
-* sudo apt-get install sshpass ansible -y
-* sudo apt-get install python-pip python-setuptools -y
-* sudo pip install wheel pywinrm pywinrm[kerberos]
-
 [[Configuring Ansible Nodes]]
 
 [[Configuring Ansible Controller]]
