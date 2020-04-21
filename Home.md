@@ -64,6 +64,7 @@ In Windows Powershell, enter the following commands:
 
 
 ## Milestone 2
+[Milestone 2 Video](https://drive.google.com/file/d/1h8fzsSsDJOKElOOaXEfwPi7mUSUx5fSK/view?usp=sharing)
 ### Configuring DHCP 1 and 2 for DHCP Service
 On DHCP 1:
 * `sudo yum install dhcp -y`
