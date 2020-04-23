@@ -101,3 +101,28 @@ Enter the following commands on Util:
 ![MS2_util1](https://user-images.githubusercontent.com/54678845/79810986-87f0b200-8342-11ea-8292-06cdebc2563d.png)
 
 ## Milestone 3
+### Docker
+Install Docker on Docker01-group2
+* sudo apt update
+* sudo apt install apt-transport-https ca-certificates curl software-properties-common
+* curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+* sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu bionic stable"
+* sudo apt update
+* apt-cache policy docker-ce
+* sudo apt install docker-ce
+* sudo systemctl status docker # to see if it's running
+* apt install docker-compose
+
+Add user to the docker group
+* sudo usermod -aG docker ${USER}
+* su - ${USER}
+* id-nG
+
+Install httpd with Docker
+* docker pull httpd
+* mkdir httpd # in docker home directory 
+* cd httpd
+* Create a file called "Dockerfile" with the following contents:
+
+
+
