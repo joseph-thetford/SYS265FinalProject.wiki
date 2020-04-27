@@ -7,7 +7,7 @@ Contributors: Ben Fretz, Giang Pham, Joe Thetford
 ![image](https://user-images.githubusercontent.com/54678845/80419503-41053e00-88a7-11ea-8df3-7be552523530.png)
 
 ## Milestone 1
-[Demo of Redundant ADDS](https://drive.google.com/file/d/1D1bGyBkxFFyTIVBS-22-epWJ-lqaktvz/view?usp=sharing)
+[Milestone 1 Demo](https://drive.google.com/file/d/1D1bGyBkxFFyTIVBS-22-epWJ-lqaktvz/view?usp=sharing)
 ### Network Connection
 
 [[Configure Firewall]]
@@ -39,7 +39,7 @@ Contributors: Ben Fretz, Giang Pham, Joe Thetford
 
 
 ## Milestone 2
-[Milestone 2 Video](https://drive.google.com/file/d/1h8fzsSsDJOKElOOaXEfwPi7mUSUx5fSK/view?usp=sharing)
+[Milestone 2 Demo](https://drive.google.com/file/d/1h8fzsSsDJOKElOOaXEfwPi7mUSUx5fSK/view?usp=sharing)
 
 ### DHCP
 
