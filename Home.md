@@ -124,3 +124,61 @@ Install httpd with Docker
 * _cd httpd_
 * _docker run -dit --name my-httpd2 -p 8080:80 -v "$PWD":/usr/local/apache2/htdocs/ httpd:2.4_
 * _ufw allow 8080/tcp_ # to allow port 8080 traffic
+
+GPO Remote Desktop W1 and W2
+* On MGMT01, add new Group Policy Management role features
+* Under Group Policy, create a new Organization Unit named RemotelyW1W2
+* In RemotelyW1W2, create new GPO named RemoteDesktopW1W2
+* In new GPO → Computer Configuration → Policies → Administrative Templates → Windows Components → Remote * * Desktop Services → Remote Desktop Session Host → Connections → Allow users to connect … → Enable
+
+[image]
+* Enable Force and Link
+
+[image]
+* Under AD Users and Computers, add W1 and W2 to RemotelyW1W2
+
+[image]
+* On wks01 and wks02, cmd → gpupdate /force
+* In Firewall, allow Remote Desktop rule in both wks01 and wks02
+* Run Remote Desktop Connection on WKS01, type WKS02 full name and password
+
+[image]
+
+GPO Wallpaper for domain users
+* Create new 2 users for this test called gpo.user1 and gpo.user2 (Ch@mpl@1n!20)
+* Add 2 users to the domain admin group
+* Under Group Policy Management, create a new Organization Unit named Wallpaper Policy
+* Create a new GPO named WallPolicy
+* In new GPO → Edit → User Configuration → Policies → Administrative Templates → Desktop → Desktop:	
+    * Enable Active Desktop
+    * Enable Desktop Wallpaper → edit Wallpaper Name
+
+[image]
+* At Wallpaper name, use UNC path instead of local path
+
+[image]
+* Enable Enforced and Link
+
+[image]
+* Add gpo.user1 and gpo.user2 to new OU
+
+[image]
+* on w1, w2, and mgmt2, run _gpupdate /force_
+* Log out and log back in to apply changes
+
+GPO move user-profiles and home directory to DFS on W1/W2
+* On mgmt01, add DFS01 and DFS02 as a server
+* Install File Server role on both DFS01 and DFS02 server
+* On DFS01 → Computer Management → Shared Folders → Shares → create a new shared folder named ‘dfs’ with the path c:\dfs1 and allows Admins full access & others read-only access
+
+[image]
+* On DFS02, create dfs2 shared folder with the path c:\dfs2
+
+[image]
+* On WKS01, under AD account, access to 2 shared and create 2 files on dfs01 and dfs02
+
+[image]
+* install DFS Management Tools feature on MGMT01
+* Add DFS Namespace and DFS Replication roles on MGMT01
+* Add DFS Replication role to both DFS01 and DFS02
+* On MGMT01 → DFS Management → Make a new Namespace server
