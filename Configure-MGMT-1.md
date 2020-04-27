@@ -1,5 +1,5 @@
 * Change interface to LAN
-* Set IP address to 172.16.1.14 and 172.16.1.15 (for mgmt 1 and 2 respectively)
+* Set IP address to 172.16.1.14
 * Set netmask to 255.255.255.0
 * Set gateway to 172.16.1.2
 * Set DNS to 172.16.1.12
