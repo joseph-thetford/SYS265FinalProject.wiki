@@ -18,5 +18,4 @@
 * _docker pull httpd_
 * _mkdir httpd # in docker home directory_ 
 * _cd httpd_
-* _docker run -dit --name my-httpd2 -p 8080:80 -v "$PWD":/usr/local/apache2/htdocs/ httpd:2.4_
-* _ufw allow 8080/tcp_ # to allow port 8080 traffic
+* _docker run -dit --name my-httpd2 -p 8080:80 -v "$PWD":/usr/local/apache2/htdocs/ httpd:2.4
