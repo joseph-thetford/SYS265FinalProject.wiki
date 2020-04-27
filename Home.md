@@ -38,6 +38,8 @@ Contributors: Ben Fretz, Giang Pham, Joe Thetford
 ## Milestone 2
 [Milestone 2 Video](https://drive.google.com/file/d/1h8fzsSsDJOKElOOaXEfwPi7mUSUx5fSK/view?usp=sharing)
 
+### DHCP
+
 [[Configuring Redundant DHCP]]
 
 ### Configure Ansible Controller and Nodes
