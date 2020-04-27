@@ -11,10 +11,6 @@ Contributors: Ben Fretz, Giang Pham, Joe Thetford
 
 [[Configure DHCP 1 and 2]]
 
-[[Configure DFS 1 and 2]]
-
-[[Configure DC 1 and 2]]
-
 [[Configure MGMT 1]]
 
 [[Configure MGMT 2]]
