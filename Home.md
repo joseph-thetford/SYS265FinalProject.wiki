@@ -13,7 +13,7 @@ Contributors: Ben Fretz, Giang Pham, Joe Thetford
 
 [[Configure DC 1 and 2]]
 
-[[Configure DFS 1 ad 2]]
+[[Configure DFS 1 and 2]]
 
 [[Configure MGMT 1]]
 
