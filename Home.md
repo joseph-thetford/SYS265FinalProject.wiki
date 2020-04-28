@@ -5,7 +5,7 @@ Contributors: Ben Fretz, Giang Pham, Joe Thetford
 
 [Milestone 2 Demo](https://drive.google.com/file/d/1h8fzsSsDJOKElOOaXEfwPi7mUSUx5fSK/view?usp=sharing)
 
-[Milestone 3 Demo](https://drive.google.com/file/d/1c69173gNtoAAobU2Llv6xcvVomqC4XUd/view)
+[Milestone 3 Demo](https://drive.google.com/file/d/1c69173gNtoAAobU2Llv6xcvVomqC4XUd/view?usp=sharing)
 
 [System RVTMs](https://docs.google.com/document/d/1q4PixUPixnsDlvqeXqhSZV06mVo4DdcBp1MbVXXqW7U/edit?usp=sharing)
 
