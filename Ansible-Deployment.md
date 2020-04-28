@@ -12,6 +12,19 @@
 
 ![image](https://user-images.githubusercontent.com/54678845/80437414-8178b200-88cf-11ea-8663-a17669354863.png)
 
+## Apt Package Installation
+* Create apt.yml with the following:
+
+![image](https://user-images.githubusercontent.com/54678845/80443953-6cefe600-88de-11ea-9316-e821392c473c.png)
+
+* Edit inventory.txt to reflect the following:
+
+![image](https://user-images.githubusercontent.com/54678845/80443998-885af100-88de-11ea-9f3b-6a2b8d8a4577.png)
+
+* _ansible-playbook -i inventory.txt roles/apt.yml --ask-pass_
+
+![image](https://user-images.githubusercontent.com/54678845/80443928-5ea1ca00-88de-11ea-8d50-667f2a15614f.png)
+
 ## Local Linux User Creation
 
 We were unable to get this to work
